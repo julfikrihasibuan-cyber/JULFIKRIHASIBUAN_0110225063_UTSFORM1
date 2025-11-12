@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Data Masjid</title>
+  
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Form Data Masjid</h2>
+    <form action="#" method="post">
+      
+      <label>Nama Masjid:</label>
+      <input type="text" name="nama_masjid" placeholder="Masukkan nama masjid" required>
+
+      <div class="row">
+        <div>
+          <label>Kecamatan:</label>
+          <select name="kecamatan" required>
+            <option value="">-- Pilih Kecamatan --</option>
+            <option>Padangsidimpuan Utara</option>
+            <option>Padangsidimpuan selatan</option>
+            <option>Batunadua</option>
+            <option>Hutaimbaru</option>
+          </select>
+        </div>
+        <div>
+          <label>Kelurahan:</label>
+          <select name="kelurahan" required>
+            <option value="">-- Pilih Kelurahan --</option>
+            <option>Kayuombun</option>
+            <option>Sadabuan</option>
+            <option>Pakkal Dolok</option>
+            <option>Kampung dare</option>
+            <option>Kampung Jawa</option>
+            <option>Sigiring_Giring</option>
+            <option>Tano Bato</option>
+          </select>
+        </div>
+      </div>
+
+      <label>Deskripsi Fasilitas:</label>
+      <textarea name="deskripsi_fasilitas" placeholder="Tuliskan fasilitas masjid "></textarea>
+
+      <label>Nama Pengurus DKM:</label>
+      <input type="text" name="pengurus_dkm" placeholder="Nama Ketua DKM">
+
+      <label>No HP / Telepon:</label>
+      <input type="text" name="no_hp" placeholder="Contoh: 0812xxxxxxx">
+
+      <label>Email:</label>
+      <input type="email" name="email" placeholder="saud@email.com">
+
+      <label>Alamat Web:</label>
+      <input type="text" name="website" value="http://">
+
+      <label>Alamat Lengkap:</label>
+      <input type="text" name="alamat" placeholder="Masukkan alamat lengkap masjid">
+
+      <label>Latitude, Longitude:</label>
+      <input type="text" name="koordinat" placeholder="contoh: -6.3902, 106.8227">
+
+      <div class="buttons">
+        <input type="submit" value="Simpan">
+        <input type="button" value="Update">
+        <input type="button" value="Hapus">
+      </div>
+
+    </form>
+  </div>
+</body>
+</html>
